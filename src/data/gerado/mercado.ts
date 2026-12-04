@@ -7,7 +7,7 @@
 import type { Manifesto } from "@/lib/fontes/tipos";
 
 export const MERCADO: Manifesto = {
-  "rodadoEm": "2026-12-03T21:07:21.930Z",
+  "rodadoEm": "2026-12-04T10:46:02.529Z",
   "fontes": [
     {
       "nome": "Banco Central",
@@ -149,7 +149,7 @@ export const MERCADO: Manifesto = {
         5.5912,
         5.6065
       ],
-      "estado": "novo"
+      "estado": "mantido"
     }
   }
 };
