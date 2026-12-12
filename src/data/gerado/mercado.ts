@@ -7,11 +7,12 @@
 import type { Manifesto } from "@/lib/fontes/tipos";
 
 export const MERCADO: Manifesto = {
-  "rodadoEm": "2026-12-11T11:02:46.996Z",
+  "rodadoEm": "2026-12-12T11:22:08.874Z",
   "fontes": [
     {
       "nome": "Banco Central",
-      "ok": true
+      "ok": false,
+      "erro": "This operation was aborted"
     },
     {
       "nome": "B3 (brapi)",
@@ -63,7 +64,7 @@ export const MERCADO: Manifesto = {
         13.75,
         13.75
       ],
-      "estado": "mantido"
+      "estado": "velho"
     },
     "ipca": {
       "id": "ipca",
@@ -103,7 +104,7 @@ export const MERCADO: Manifesto = {
         4.58,
         4.63
       ],
-      "estado": "mantido"
+      "estado": "velho"
     },
     "dolar": {
       "id": "dolar",
@@ -148,7 +149,7 @@ export const MERCADO: Manifesto = {
         5.6853,
         5.7344
       ],
-      "estado": "novo"
+      "estado": "velho"
     }
   }
 };
