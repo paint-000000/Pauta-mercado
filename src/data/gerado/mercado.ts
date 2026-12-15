@@ -7,12 +7,11 @@
 import type { Manifesto } from "@/lib/fontes/tipos";
 
 export const MERCADO: Manifesto = {
-  "rodadoEm": "2026-12-12T11:22:08.874Z",
+  "rodadoEm": "2026-12-15T15:35:38.855Z",
   "fontes": [
     {
       "nome": "Banco Central",
-      "ok": false,
-      "erro": "This operation was aborted"
+      "ok": true
     },
     {
       "nome": "B3 (brapi)",
@@ -26,11 +25,11 @@ export const MERCADO: Manifesto = {
       "valor": 13.75,
       "variacao": 0,
       "variacaoPct": 0,
-      "apuradoEm": "2026-12-10T12:00:00-03:00",
+      "apuradoEm": "2026-12-15T12:00:00-03:00",
       "fonte": {
         "nome": "Banco Central",
         "url": "https://www.bcb.gov.br",
-        "publicadoEm": "2026-12-10T12:00:00-03:00"
+        "publicadoEm": "2026-12-15T12:00:00-03:00"
       },
       "serie": [
         13.75,
@@ -64,18 +63,18 @@ export const MERCADO: Manifesto = {
         13.75,
         13.75
       ],
-      "estado": "velho"
+      "estado": "mantido"
     },
     "ipca": {
       "id": "ipca",
-      "valor": 4.63,
-      "variacao": 0.04999999999999982,
-      "variacaoPct": 1.091703056768555,
-      "apuradoEm": "2026-10-01T12:00:00-03:00",
+      "valor": 4.82,
+      "variacao": 0.1900000000000004,
+      "variacaoPct": 4.1036717062635075,
+      "apuradoEm": "2026-11-01T12:00:00-03:00",
       "fonte": {
         "nome": "Banco Central",
         "url": "https://www.bcb.gov.br",
-        "publicadoEm": "2026-10-01T12:00:00-03:00"
+        "publicadoEm": "2026-11-01T12:00:00-03:00"
       },
       "serie": [
         4.76,
@@ -102,24 +101,23 @@ export const MERCADO: Manifesto = {
         4.44,
         4.22,
         4.58,
-        4.63
+        4.63,
+        4.82
       ],
-      "estado": "velho"
+      "estado": "novo"
     },
     "dolar": {
       "id": "dolar",
-      "valor": 5.7344,
-      "variacao": 0.049100000000000144,
-      "variacaoPct": 0.8636307670659445,
-      "apuradoEm": "2026-12-10T12:00:00-03:00",
+      "valor": 5.7686,
+      "variacao": 0.027899999999999814,
+      "variacaoPct": 0.48600344905673193,
+      "apuradoEm": "2026-12-14T12:00:00-03:00",
       "fonte": {
         "nome": "Banco Central",
         "url": "https://www.bcb.gov.br",
-        "publicadoEm": "2026-12-10T12:00:00-03:00"
+        "publicadoEm": "2026-12-14T12:00:00-03:00"
       },
       "serie": [
-        5.342,
-        5.3744,
         5.4212,
         5.4935,
         5.4778,
@@ -147,9 +145,11 @@ export const MERCADO: Manifesto = {
         5.6706,
         5.7726,
         5.6853,
-        5.7344
+        5.7344,
+        5.7407,
+        5.7686
       ],
-      "estado": "velho"
+      "estado": "novo"
     }
   }
 };
