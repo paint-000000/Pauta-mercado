@@ -7,7 +7,7 @@
 import type { Manifesto } from "@/lib/fontes/tipos";
 
 export const MERCADO: Manifesto = {
-  "rodadoEm": "2026-12-24T01:42:58.941Z",
+  "rodadoEm": "2026-12-25T01:35:09.035Z",
   "fontes": [
     {
       "nome": "Banco Central",
@@ -25,11 +25,11 @@ export const MERCADO: Manifesto = {
       "valor": 13.75,
       "variacao": 0,
       "variacaoPct": 0,
-      "apuradoEm": "2026-12-23T12:00:00-03:00",
+      "apuradoEm": "2026-12-24T12:00:00-03:00",
       "fonte": {
         "nome": "Banco Central",
         "url": "https://www.bcb.gov.br",
-        "publicadoEm": "2026-12-23T12:00:00-03:00"
+        "publicadoEm": "2026-12-24T12:00:00-03:00"
       },
       "serie": [
         13.75,
@@ -108,17 +108,16 @@ export const MERCADO: Manifesto = {
     },
     "dolar": {
       "id": "dolar",
-      "valor": 5.6568,
-      "variacao": -0.006700000000000372,
-      "variacaoPct": -0.11830140372561795,
-      "apuradoEm": "2026-12-23T12:00:00-03:00",
+      "valor": 5.6779,
+      "variacao": 0.021100000000000563,
+      "variacaoPct": 0.37300240418612224,
+      "apuradoEm": "2026-12-24T12:00:00-03:00",
       "fonte": {
         "nome": "Banco Central",
         "url": "https://www.bcb.gov.br",
-        "publicadoEm": "2026-12-23T12:00:00-03:00"
+        "publicadoEm": "2026-12-24T12:00:00-03:00"
       },
       "serie": [
-        5.5606,
         5.6143,
         5.6518,
         5.7324,
@@ -147,7 +146,8 @@ export const MERCADO: Manifesto = {
         5.6807,
         5.6759,
         5.6635,
-        5.6568
+        5.6568,
+        5.6779
       ],
       "estado": "novo"
     }
